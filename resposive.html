@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @media (max-width: 768px) {
+            body { overflow-x: hidden; }
+            img, video { max-width: 100%; height: auto; }
+            [class*="w-[600px]"], [class*="w-[220px]"] { width: 100% !important; max-width: 100% !important; }
+            [class*="ml-10"] { margin-left: 0 !important; }
+            [class*="flex"] { flex-wrap: wrap; }
+        }
+    </style>
+    <style>
+        /* global responsive helper */
+        body { overflow-x: hidden; }
+        img, video { max-width: 100%; height: auto; }
+        @media (max-width: 1024px) {
+            [class*="w-[1520px]"], [class*="w-[1260px]"], [class*="w-[700px]"], [class*="w-[600px]"], [class*="w-[400px]"], [class*="w-[350px]"], [class*="w-[300px]"], [class*="w-[270px]"], [class*="w-96"] { width: 100% !important; max-width: 100% !important; }
+            [class*="ml-[500px]"], [class*="ml-[300px]"], [class*="ml-[250px]"], [class*="ml-[200px]"], [class*="ml-[120px]"], [class*="ml-80"], [class*="ml-24"], [class*="ml-20"] { margin-left: 0 !important; }
+            [class*="mr-[600px]"], [class*="mr-[200px]"] { margin-right: 0 !important; }
+        }
+    </style>
+</head>
+
+<body>
+    <div class=" bg-gray-100 sm:visible md:hidden lg:hidden  w-full">
+        <div class="flex m-4 gap-2">
+            <div>
+                <img
+                    src=" https://s3-alpha.figma.com/hub/file/3104990295/84797193-e6a1-4c1f-a4e7-d543dd523f42-cover.png" class="w-[30px] h-[30px] mt-2 " />
+            </div>
+            <div>
+                <h1 class="text-xl font-bold text-red-600   mt-1">
+                    depop
+                </h1>
+            </div>
+
+            <div class="m-2 gap-2  mt-2 ml-10">
+                <i class="far fa-envelope text-2xl"></i>
+                <i class="fa-regular fa-heart text-2xl cursor-pointer"></i>
+                <a href="bag.html"> <i class="fa-solid fa-bag-shopping text-2xl cursor-pointer"></i></a>
+
+
+            </div>
+
+
+        </div>
+        <div class="mt-1">
+                <div class="flex border-2 border-black w-[220px] rounded-2xl m-4">
+                    <div class="m-1 ml-2">
+
+                        <i class="fa-solid fa-magnifying-glass"></i>
+
+                    </div>
+                    <div>
+                        <input class=" w-[600px] m-1 outline-none rounded-2xl " type="text" placeholder="Search...">
+                    </div>
+                </div>
+            </div>
+        <div>
+            <ul class="p-2  flex gap-2">
+                <li class="cursor-pointer hover:text-red-500 border-2 bg-black text-white text-sm rounded-xl p-2">Home</li>
+                <li class="cursor-pointer hover:text-red-500 border-2 bg-black text-white rounded-xl text-sm p-2">Men</li>
+                <li class="cursor-pointer hover:text-red-500 border-2 bg-black text-white rounded-xl text-sm p-2">Women</li>
+                <li class="cursor-pointer hover:text-red-500 border-2 bg-black text-white rounded-xl text-sm p-2">Kids</li>
+                
+            </ul>
+        </div>
+
+    </div>
+
+</body>
+
+</html>

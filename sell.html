@@ -1,0 +1,1072 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+        integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"
+        integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y"
+        crossorigin="anonymous"></script>
+    <style>
+        #hide-page {
+            display: none;
+        }
+
+        #home-page:hover #hide-page {
+            display: block;
+
+        }
+
+        #about-div {
+            display: none;
+        }
+
+        #about-hide:hover #about-div {
+            display: block;
+        }
+
+        #pesa {
+            display: none;
+        }
+
+        #price-div:hover #pesa {
+            display: block;
+        }
+    </style>
+    <style>
+        /* global responsive helper */
+        body {
+            overflow-x: hidden;
+        }
+
+        img,
+        video {
+            max-width: 100%;
+            height: auto;
+        }
+
+        @media (max-width: 1024px) {
+
+            [class*="w-[1520px]"],
+            [class*="w-[1260px]"],
+            [class*="w-[700px]"],
+            [class*="w-[600px]"],
+            [class*="w-[400px]"],
+            [class*="w-[350px]"],
+            [class*="w-[300px]"],
+            [class*="w-[270px]"],
+            [class*="w-96"] {
+                width: 100% !important;
+                max-width: 100% !important;
+            }
+
+            [class*="ml-[500px]"],
+            [class*="ml-[300px]"],
+            [class*="ml-[250px]"],
+            [class*="ml-[200px]"],
+            [class*="ml-[120px]"],
+            [class*="ml-80"],
+            [class*="ml-24"],
+            [class*="ml-20"] {
+                margin-left: 0 !important;
+            }
+
+            [class*="mr-[600px]"],
+            [class*="mr-[200px]"] {
+                margin-right: 0 !important;
+            }
+        }
+    </style>
+</head>
+
+<body class="pt-0 lg:pt-[150px]">
+    <div class="bg-gray-100 md:hidden w-full">
+        <div class="flex items-center justify-between m-4 gap-2">
+            <div class="flex items-center gap-3">
+                <button type="button" data-mobile-menu-toggle>
+                    <i class="fa-solid fa-bars text-xl"></i>
+                </button>
+                <a href="index.html" class="text-xl font-bold text-red-600">depop</a>
+            </div>
+            <div class="flex items-center gap-3">
+                <i class="fa-regular fa-heart text-2xl cursor-pointer"></i>
+                <a href="bag.html"><i class="fa-solid fa-bag-shopping text-2xl cursor-pointer"></i></a>
+            </div>
+        </div>
+        <div class="px-4 pb-3">
+            <div class="flex border-2 border-black w-full rounded-2xl">
+                <div class="m-1 ml-2"><i class="fa-solid fa-magnifying-glass"></i></div>
+                <input class="w-full m-1 outline-none rounded-2xl" type="text" placeholder="Search...">
+            </div>
+        </div>
+        <div class="px-4 pb-3 hidden" data-mobile-menu>
+            <ul class="flex flex-col gap-2 text-sm font-semibold">
+                <li class="px-3 py-2 rounded-lg bg-black text-white"><a href="index.html">Home</a></li>
+                <li class="px-3 py-2 rounded-lg border"><a href="mens.html">Men</a></li>
+                <li class="px-3 py-2 rounded-lg border"><a href="product.html">Women</a></li>
+                <li class="px-3 py-2 rounded-lg border"><a href="stock.html">Kids</a></li>
+                <li class="px-3 py-2 rounded-lg border"><a href="sell.html">Sale</a></li>
+            </ul>
+        </div>
+    </div>
+    <header class="relative lg:fixed top-0 left-0 w-full bg-white z-50 ">
+        <div
+            class="hidden md:flex flex-wrap lg:flex-nowrap items-center justify-between gap-3 border-t-2 border-b-2 p-2 m-2">
+            <div>
+                <a href="index.html" class="text-2xl lg:text-3xl font-bold text-red-600 tracking-wide">
+                    depop
+                </a>
+            </div>
+            <div class="mt-1 flex-1 lg:flex-none">
+                <div class="flex border-2 border-black w-full md:max-w-[360px] lg:w-[700px] rounded-2xl m-1 ">
+                    <div class="m-1 ml-2">
+
+                        <i class="fa-solid fa-magnifying-glass"></i>
+
+                    </div>
+                    <input class="w-full m-1 outline-none rounded-2xl" type="text" placeholder="Search...">
+                </div>
+            </div>
+
+
+
+            <div class="flex items-center mt-1 gap-2">
+                <div class="m-2 gap-2 flex items-center">
+                    <i class="fa-regular fa-heart text-2xl cursor-pointer"></i>
+                    <a href="bag.html"> <i class="fa-solid fa-bag-shopping text-2xl cursor-pointer"></i></a>
+
+                </div>
+                <div class="flex items-center gap-2">
+                    <button
+                        class="hidden lg:inline-flex bg-gray-800 text-white h-[40px] px-6 py-2 font-bold hover:bg-gray-900">
+                        Sell now
+                    </button>
+                    <button
+                        class="hidden lg:inline-flex border h-[40px] border-2 border-black px-6 py-2 font-bold hover:bg-gray-100"><a
+                            href="signup.html">
+                            Sign up
+                        </a>
+                    </button>
+                    <BUTTON class="font-bold border border-black px-4 h-[40px]"> <a href="signup.html">
+                            LOGIN
+                        </a>
+                    </BUTTON>
+                </div>
+            </div>
+        </div>
+        <div>
+            <div class="hidden md:block lg:hidden px-2 pb-2">
+                <ul class="flex gap-2 overflow-x-auto whitespace-nowrap text-sm font-semibold">
+                    <li class="px-3 py-2 rounded-lg bg-black text-white"><a href="index.html">Home</a></li>
+                    <li class="px-3 py-2 rounded-lg border"><a href="mens.html">Men</a></li>
+                    <li class="px-3 py-2 rounded-lg border"><a href="product.html">Women</a></li>
+                    <li class="px-3 py-2 rounded-lg border"><a href="stock.html">Kids</a></li>
+                    <li class="px-3 py-2 rounded-lg border"><a href="sell.html">Sale</a></li>
+                </ul>
+            </div>
+            <nav>
+                <ul class="hidden lg:flex gap-2 p-2 font-bold text-lg border-b-2 m-2 relative z-50 ">
+
+                    <li class="font-bold cursor-pointer px-4 hover:bg-black hover:text-white " id="home-page"> Womens
+
+                        <div class=" bg-gray-300 absolute left-2 w-[1520px] h-[500px] m-[-0px] " id="hide-page">
+                            <div class=" flex justify-between m-20 gap-4 ">
+                                <div>
+                                    <h1 class="font-bold text-2xl mt-4 text-red-600">Shop by catageries</h1>
+                                    <ul class=" text-lg  space-y-3 mt-4 text-black ">
+                                        <li> <a href="mens.html">Top</a></li>
+                                        <li> <a href="mens.html">Jeens</a></li>
+                                        <li> <a href="mens.html">Sweaters</a></li>
+                                        <li> <a href="mens.html"> Skirt</a></li>
+                                        <li> <a href="mens.html">Dresses</a></li>
+                                        <li> <a href="mens.html">coat & Jacket</a></li>
+                                    </ul>
+                                </div>
+                                <div>
+
+                                    <ul class=" text-lg space-y-3 mt-14 cursor-pointer text-black">
+                                        <li><a href="mens.html"> Shoes</a></li>
+                                        <li> <a href="mens.html">Bags & Purses</a></li>
+                                        <li> <a href="mens.html"> Sunglasses </a></li>
+                                        <li> <a href="mens.html">hates</a></li>
+                                        <li> <a href="menjwlry.html">Jawelry</a></li>
+
+                                    </ul>
+                                </div>
+                                <div>
+                                    <h1 class="font-bold  text-2xl mt-4 text-red-600"> Features</h1>
+                                    <ul class="space-y-3 mt-4 text-black ">
+                                        <li> <a href="mens.html">Wordrobe Essentials</a></li>
+                                        <li> <a href="mens.html">Denim everythings</a></li>
+                                        <li><a href="mens.html"> Lifestyle Sneakers</a></li>
+                                        <li> <a href="mens.html">Office Wear</a></li>
+                                        <li> <a href="mens.html"> Gym Gear</a></li>
+                                    </ul>
+                                </div>
+                                <div>
+
+                                    <div class=" flex gap-4 p-2 ">
+                                        <div>
+                                            <img src="images/00s_Desktop_MW (1).jpg"
+                                                class=" w-[220px] h-[170px] bg-gray-300" />
+
+                                        </div>
+                                        <div>
+                                            <img src="images/3-o.webp" class=" w-[220px] h-[170px] bg-gray-300" />
+                                        </div>
+                                    </div>
+                                    <div class=" flex gap-4 p-2">
+                                        <div>
+                                            <img src="images/P0_-_2026-04-14T173035.908.webp"
+                                                class=" w-[220px] h-[170px] bg-gray-300" />
+                                        </div>
+                                        <div>
+                                            <img src="images/P0_-_2026-04-14T173059.712.webp"
+                                                class=" w-[220px] h-[170px] bg-gray-300" />
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+
+
+                        </div>
+                    </li>
+
+                    <li class="font-bold cursor-pointer px-4 hover:bg-black hover:text-white  " id="home-page"> Mens
+
+                        <div class=" bg-gray-300 absolute left-2 w-[1520px] h-[500px]  hidden group-hover:block"
+                            id="hide-page">
+                            <div class=" flex justify-between m-20">
+                                <div>
+                                    <h1 class="font-bold text-2xl mt-4 text-red-600"> Shop by catageries</h1>
+                                    <ul class=" text-lg space-y-3 mt-4 cursor-pointer text-black">
+                                        <li> <a href="mens.html"> T-shart</a></li>
+                                        <li><a href="mens.html"> shirts</a></li>
+                                        <li><a href="menhoody.html">hoodies</a></li>
+                                        <li> <a href="mens.html"> jeans</a></li>
+                                        <li> <a href="mens.html">sweaters</a></li>
+                                        <li> <a href="menhoody.html"> coat & Jacket</a></li>
+                                    </ul>
+
+                                </div>
+                                <div>
+
+                                    <ul class=" text-lg space-y-3 mt-12 cursor-pointer text-black">
+                                        <li><a href="menhoody.html">shoes</a></li>
+                                        <li> <a href="mens.html">Bags</a></li>
+                                        <li><a href="mens.html">hats</a></li>
+                                        <li> <a href="menjwlry.html">Jawelry</a></li>
+                                        <li> <a href="mens.html">Sunglasses</a></li>
+                                        <li><a href="mens.html"> Big & Tall </a></li>
+                                    </ul>
+                                </div>
+                                <div>
+                                    <h1 class="font-bold  text-2xl mt-4 text-red-600"> Features</h1>
+                                    <ul class="space-y-3 mt-4 text-black">
+                                        <li><a href="mens.html"> Wordrobe Essentials</a></li>
+                                        <li><a href="mens.html"> Denim everythings </a></li>
+                                        <li> <a href="mens.html"> Lifestyle Sneakers</a></li>
+                                        <li> <a href="mens.html">Office Wear</a></li>
+                                        <li> <a href="mens.html"> Gym Gear</a></li>
+                                    </ul>
+                                </div>
+                                <div>
+
+                                    <div class=" flex gap-4 p-2 ">
+                                        <div>
+                                            <img src="images/adidas1 (1).webp"
+                                                class=" w-[220px] h-[170px] bg-gray-300" />
+
+                                        </div>
+                                        <div>
+                                            <img src="images/80s_Desktop_MW (1).jpg"
+                                                class=" w-[220px] h-[170px] bg-gray-300" />
+                                        </div>
+                                    </div>
+                                    <div class=" flex gap-4 p-2">
+                                        <div>
+                                            <img src="images/adidas2 (1).webp"
+                                                class=" w-[220px] h-[170px] bg-gray-300" />
+                                        </div>
+                                        <div>
+                                            <img src="images/adidas3.webp" class=" w-[220px] h-[170px] bg-gray-300" />
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+
+
+                        </div>
+                    </li>
+                    <li class="font-bold cursor-pointer px-4 hover:bg-black hover:text-white " id="home-page"> Kids
+
+                        <div class=" bg-gray-300 absolute left-2 w-[1520px] h-[500px]  hidden group-hover:block"
+                            id="hide-page">
+                            <div class=" flex justify-between m-20">
+                                <div>
+                                    <h1 class="font-bold text-2xl mt-4 text-red-600"> Shop by catageries</h1>
+                                    <ul class=" text-lg space-y-3 mt-4 cursor-pointer text-black">
+                                        <li> <a href="mens.html">Tops </a></li>
+                                        <li><a href="mens.html"> Bottoms </a></li>
+                                        <li><a href="mens.html"> Dresses </a></li>
+                                        <li> <a href="menhoody.html">jacket</a></li>
+                                        <li><a href="mens.html"> Shoes </a></li>
+                                        <li><a href="mens.html"> Bundles</a></li>
+                                    </ul>
+                                </div>
+                                <div>
+                                    <h1 class="font-bold text-2xl mt-4 text-red-600"> Popular Brands</h1>
+                                    <ul class=" text-lg space-y-3 mt-4 cursor-pointer text-black">
+                                        <li><a href="mens.html"> Carhart</a></li>
+                                        <li> <a href="mens.html">Tops </a></li>
+                                        <li><a href="mens.html"> Bottoms </a></li>
+                                        <li><a href="mens.html"> Dresses </a></li>
+                                        <li> <a href="menhoody.html">jacket</a></li>
+                                        <li> <a href="mens.html"> Vans</a></li>
+                                    </ul>
+                                </div>
+                                <div>
+                                    <h1 class="font-bold  text-2xl mt-4 text-red-600"> Shop by Gender</h1>
+                                    <ul class="space-y-3 mt-4 text-black">
+                                        <li> Boys</li>
+                                        <li> girls</li>
+                                        <li> Unisex</li>
+                                    </ul>
+                                </div>
+                                <div>
+
+                                    <div class=" flex gap-4 p-2 ">
+                                        <div>
+                                            <img src="images/DepopKids-Meganav_tiles-Teen-d__3 (1).png "
+                                                class=" w-[220px] h-[170px] bg-gray-300" />
+
+                                        </div>
+                                        <div>
+                                            <img src="images/DepopKids-Meganav_tiles-Teen-d__4.png"
+                                                class=" w-[220px] h-[170px] bg-gray-300" />
+                                        </div>
+                                    </div>
+                                    <div class=" flex gap-4 p-2">
+                                        <div>
+                                            <img src="images/DepopKids-Meganav_tiles-Teen-m.jpg"
+                                                class=" w-[220px] h-[170px] bg-gray-300" />
+                                        </div>
+                                        <div>
+                                            <img src="images/ki" class=" w-[220px] h-[170px] bg-gray-300" />
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+
+
+                        </div>
+                    </li>
+
+
+                    <li class="font-bold  cursor-pointer px-4 hover:bg-black hover:text-white  " id="home-page"> Brands
+
+                        <div class=" bg-gray-300  absolute left-2 w-[1520px] h-[500px] hidden group-hover:block"
+                            id="hide-page">
+                            <div class=" flex justify-between  m-20">
+                                <div>
+                                    <h1 class="font-bold text-2xl mt-4 text-red-600"> Popular Brands</h1>
+                                    <ul class=" text-lg space-y-3 mt-4 cursor-pointer text-black">
+                                        <li><a href="mens.html"> Abercrombie 7 Fitch</a></li>
+                                        <li><a href="mens.html"> Adidas</a></li>
+                                        <li><a href="mens.html"> Brandy Melville</a></li>
+                                        <li><a href="stock.html"> Carhartt</a></li>
+                                        <li> <a href="mens.html">Dickies</a></li>
+                                        <li> <a href="mens.html">Coach</a></li>
+                                    </ul>
+                                </div>
+                                <div>
+
+                                    <ul class=" text-lg space-y-3 mt-16 cursor-pointer text-black">
+                                        <li> <a href="mens.html">Free people </a></li>
+                                        <li> <a href="mens.html">Harley Davidson </a></li>
+                                        <li> <a href="mens.html">Jorden</a></li>
+                                        <li><a href="mens.html"> Luluemon </a></li>
+                                        <li> <a href="mens.html"> New Balance</a></li>
+                                        <li> <a href="mens.html"> Nike</a> </li>
+                                    </ul>
+                                </div>
+                                <div>
+                                    <h1 class="font-bold  text-2xl mt-4 text-red-600"> Features</h1>
+                                    <ul class="space-y-3 mt-4 text-black">
+                                        <li> <a href="mens.html">Patagonia </a></li>
+                                        <li> <a href="mens.html"> Polo Ralph Lauren</a></li>
+                                        <li><a href="mens.html"> The North face </a></li>
+                                        <li> <a href="mens.html"> urban Outfitters</a></li>
+                                        <li> <a href="mens.html">Zara</a></li>
+                                    </ul>
+                                </div>
+                                <div>
+
+                                    <div class=" flex gap-4 p-2 ">
+                                        <div>
+                                            <img src="images/Reformation (1).webp "
+                                                class=" w-[220px] h-[270px] bg-gray-300" />
+
+                                        </div>
+                                        <div>
+                                            <img src="images/levi-s4.webp" class=" w-[220px] h-[270px] bg-gray-300" />
+                                        </div>
+                                    </div>
+                                    <div class=" flex gap-4 p-2">
+
+                                    </div>
+                                </div>
+                            </div>
+
+
+
+                        </div>
+                    </li>
+                    <li class="font-bold group cursor-pointer px-4 hover:bg-black hover:text-white " id="home-page">
+                        Sports
+
+                        <div class=" bg-gray-300 absolute left-2 w-[1520px] h-[500px] hidden group-hover:block"
+                            id="hide-page">
+                            <div class=" flex justify-between m-20">
+                                <div>
+                                    <h1 class="font-bold text-2xl mt-1 text-red-600"> Shop by Catageries</h1>
+                                    <ul class=" text-lg space-y-3 mt-4 cursor-pointer text-black">
+                                        <li> <a href="mens.html">Jersey's</a></li>
+                                        <li><a href="mens.html"> Snakers </a></li>
+                                        <li> <a href="mens.html"> Sweatpants </a></li>
+                                        <li><a href="mens.html"> Tracksuits </a></li>
+                                        <li><a href="mens.html"> Hates</a></li>
+                                        <li><a href="mens.html"> Scraves </a></li>
+                                        <li><a href="mens.html"> cleats </a></li>
+                                    </ul>
+                                </div>
+                                <div>
+                                    <h1 class=" font-bold text-2xl mt-1 text-red-600"> Shop Vintage </h1>
+                                    <ul class=" text-lg space-y-3 mt-4 cursor-pointer text-black">
+                                        <li><a href="mens.html"> Vintage Jerseys</a></li>
+                                        <li> <a href="mens.html">Vintage Sneakers</a></li>
+                                        <li><a href="mens.html"> Vintage Sweatpants </a></li>
+                                        <li> <a href="mens.html"> Vintage Tracksuits</Track></a></li>
+                                        <li> <a href="mens.html"> Vintage hates </a></li>
+                                        <li> <a href="mens.html">Vintage Scraves </a></li>
+                                        <li> <a href="mens.html">Vintage Shorts </a></li>
+                                    </ul>
+                                </div>
+                                <div>
+                                    <h1 class="font-bold  text-2xl mt-1 text-red-600"> Shop by league</h1>
+                                    <ul class="space-y-3 mt-4 text-black">
+                                        <li> NFL</li>
+                                        <li> NHL</li>
+                                        <LI> NBA</LI>
+                                        <LI> MLB</LI>
+                                        <LI> NCAA</LI>
+                                    </ul>
+                                </div>
+                                <div>
+
+                                    <div class=" flex gap-4 p-2 ">
+                                        <div>
+                                            <img src="images/6 (1).jpg " class=" w-[220px] h-[170px] bg-gray-300" />
+
+                                        </div>
+                                        <div>
+                                            <img src="images/2_2 (1).png" class=" w-[220px] h-[170px] bg-gray-300" />
+                                        </div>
+                                    </div>
+                                    <div class=" flex gap-4 p-2">
+                                        <div>
+                                            <img src="images/4 (2).png" class=" w-[220px] h-[170px] bg-gray-300" />
+                                        </div>
+                                        <div>
+                                            <img src="images/3_1 (1).png" class=" w-[220px] h-[170px] bg-gray-300" />
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+
+
+                        </div>
+                    </li>
+                    <li class="font-bold cursor-pointer px-4 hover:bg-black hover:text-white " id="home-page"> Trending
+
+                        <div class=" bg-gray-300 absolute left-2 w-[1520px] h-[500px] hidden group-hover:block"
+                            id="hide-page">
+                            <div class=" flex justify-between m-20">
+                                <div>
+                                    <h1 class="font-bold text-2xl mt-4 text-red-600">Tranding in Women's</h1>
+                                    <ul class=" text-lg space-y-3 mt-4 cursor-pointer text-black">
+                                        <li><a href="mens.html"> festival </a></li>
+                                        <li><a href="mens.html"> Graduation </a></li>
+                                        <li> <a href="mens.html">Party fits</a></li>
+                                        <li> <a href="mens.html"> Prom </a></li>
+                                        <li> <a href="mens.html"> Summer vacation </a></li>
+                                        <li> <a href="mens.html">The bridal edits </a></li>
+                                        <li> <a href="mens.html">Wedding guest </a></li>
+                                    </ul>
+                                </div>
+                                <div>
+                                    <h1 class="font-bold text-2xl mt-4 text-red-600">Tranding in Men's</h1>
+                                    <ul class=" text-lg space-y-3 mt-4 cursor-pointer text-black">
+                                        <li><a href="mens.html"> festival </a></li>
+                                        <li><a href="mens.html"> Graduation </a></li>
+                                        <li> <a href="mens.html">Party fits</a></li>
+                                        <li> <a href="mens.html"> Prom </a></li>
+                                        <li> <a href="mens.html"> Summer vacation </a></li>
+                                        <li> <a href="mens.html">The bridal edits </a></li>
+                                        <li> <a href="mens.html">Wedding guest </a></li>
+                                    </ul>
+                                </div>
+                                <div>
+                                    <h1 class="font-bold  text-2xl mt-4 text-red-600"> Trending Items</h1>
+                                    <ul class="space-y-3 mt-4 text-black">
+                                        <li><a href="mens.html"> Bandages Dresses </a></li>
+                                        <li><a href="mens.html"> Board Shorts</a></li>
+                                        <li><a href="mens.html"> Capri Pants</a></li>
+                                        <li><a href="mens.html"> Denim Shorts</a></li>
+                                        <li> <a href="mens.html"> Flip Flops</a></li>
+                                        <li> <a href="mens.html"> Trench Coats</a></li>
+                                        <li><a href="mens.html"> Vintage Shoulder bags</a></li>
+                                    </ul>
+                                </div>
+                                <div>
+
+                                    <div class=" flex gap-4 p-2 ">
+                                        <div>
+                                            <img src="images/6 (1).jpg " class=" w-[220px] h-[170px] bg-gray-300" />
+
+                                        </div>
+                                        <div>
+                                            <img src="images/2_2 (1).png" class=" w-[220px] h-[170px] bg-gray-300" />
+                                        </div>
+                                    </div>
+                                    <div class=" flex gap-4 p-2">
+                                        <div>
+                                            <img src="images/4 (2).png" class=" w-[220px] h-[170px] bg-gray-300" />
+                                        </div>
+                                        <div>
+                                            <img src="images/3_1 (1).png" class=" w-[220px] h-[170px] bg-gray-300" />
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+
+
+                        </div>
+                    </li>
+                    <li class="font-bold  text-red-600 px-4 hover:bg-black hover:text-white " id="home-page"> Sale
+
+                        <div class=" bg-gray-300 absolute left-2 w-[1520px] h-[500px] hidden group-hover:block"
+                            id="hide-page">
+                            <div class=" flex justify-between m-20">
+                                <div>
+                                    <h1 class="font-bold text-2xl mt-4 text-red-600"> Women's sale</h1>
+                                    <ul class=" text-lg space-y-3 mt-4 cursor-pointer text-black">
+                                        <li><a href="mens.html"> Tops</a></li>
+                                        <li><a href="product.html"> Bottoms</a></li>
+                                        <li><a href="product.html"> Dresses </a></li>
+                                        <li><a href="product.html"> Bottoms</a></li>
+                                        <li><a href="mens.html"> Accessories</a></li>
+                                        <li> <a href="mens.html">coat & Jacket</a></li>
+                                    </ul>
+                                </div>
+                                <div>
+
+                                    <ul class="  space-y-3 mt-16 cursor-pointer text-black">
+                                        <li><a href="mens.html"> T-shirt</a></li>
+                                        <li><a href="product.html"> Dresses </a></li>
+                                        <li><a href="product.html"> Dresses </a></li>
+                                        <li>
+                                        <li><a href="product.html"> Leather Jackets </a></li>
+                                        <li>
+                                        <li><a href="mens.html"> Snakers </a></li>
+                                        <li>
+                                        <li><a href="product.html"> Boots</a></li>
+                                    </ul>
+                                </div>
+                                <div>
+                                    <h1 class="font-bold  text-2xl mt-4 text-red-600"> Men's Sale</h1>
+                                    <ul class="space-y-3 mt-4 text-black">
+                                        <li><a href="mens.html"> Tops</a></li>
+                                        <li><a href="product.html"> Bottoms</a></li>
+                                        <li><a href="product.html"> Dresses </a></li>
+                                        <li><a href="product.html"> Bottoms</a></li>
+                                        <li><a href="mens.html"> Accessories</a></li>
+                                        <li> <a href="mens.html">coat & Jacket</a></li>
+                                    </ul>
+                                </div>
+                                <div>
+                                    <ul class="space-y-3 mt-16 text-black">
+                                        <li><a href="mens.html"> festival </a></li>
+                                        <li><a href="mens.html"> Graduation </a></li>
+                                        <li> <a href="mens.html">Party fits</a></li>
+                                        <li> <a href="mens.html"> Prom </a></li>
+                                        <li> <a href="mens.html"> Summer vacation </a></li>
+                                        <li> <a href="mens.html">The bridal edits </a></li>
+                                        <li> <a href="mens.html">Wedding guest </a></li>
+                                    </ul>
+                                </div>
+                                <div>
+
+                                    <div class=" flex gap-4 p-2 ">
+                                        <div>
+                                            <img src="images/300x200-7 (1).jpg "
+                                                class=" w-[220px] h-[170px] bg-gray-300" />
+
+                                        </div>
+                                        <div>
+                                            <img src="images/312x208-3 (1).jpg"
+                                                class=" w-[220px] h-[170px] bg-gray-300" />
+                                        </div>
+                                    </div>
+                                    <div class=" flex gap-4 p-2">
+                                        <div>
+                                            <img src="images/312x208-5.jpg" class=" w-[220px] h-[170px] bg-gray-300" />
+                                        </div>
+                                        <div>
+                                            <img src="images/312x208-2 (1).jpg"
+                                                class=" w-[220px] h-[170px] bg-gray-300" />
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+
+
+                        </div>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <section class="bg-pink-100 py-8 lg:h-[500px] items-center flex">
+        <div class="max-w-7xl mx-auto px-4 w-full flex flex-col lg:flex-row items-center gap-8">
+            <div class="w-full lg:w-1/2">
+                <div class="w-[230px] h-[60px] rounded-3xl border-2 border-gray-300 bg-white m-2">
+                    <div class="flex mb-3">
+
+                        <a href="index.html">
+                            <button class="w-[95px] h-[42px] bg-white text-gray-700 font-medium py-1 p-1  px-2  m-2 ">
+                                Buy
+                            </button>
+                        </a>
+
+
+                        <button
+                            class="w-[95px] h-[42px] text-gray-500  bg-pink-100 font-medium py-1 px-1 rounded-full  m-2">
+                            Sell
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <h1 class="text-3xl md:text-4xl mt-6 lg:mt-10 font-bold">Turn your closet into cash</h1>
+                <p class=" mt-6"> Together, we're keeping fashion circular.</p>
+                <div>
+                    <button
+                        class=" bg-black text-white h-[40px] w-[150px] px-6 py-2 mt-6  font-bold hover:bg-gray-900 ">
+                        Shop Now
+                    </button>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mt-4">
+                    <div class="bg-gray-100 min-h-[120px] shadow rounded-xl p-4">
+                        <i class="fa-solid fa-shield text-gray-600 text-xl"></i>
+                        <h1 class="font-bold"> Sell safely</h1>
+                        <p> Depop Protection</p>
+                    </div>
+                    <div class="bg-gray-100 min-h-[120px] shadow rounded-xl p-3">
+
+                        <i class="fa-solid fa-star text-xl text-gray-700"></i>
+                        <h1 class="font-bold"> List fast</h1>
+                        <p> AI-powered listings</p>
+                    </div>
+                    <div class="bg-gray-100 min-h-[120px] shadow rounded-xl p-4">
+                        <div>
+                            <i class="fa-solid fa-truck text-xl text-gray-700"></i>
+                            <h1 class="font-bold"> Ship easily</h1>
+                            <p> No printer needed</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+
+
+            <div class="w-full lg:w-1/2">
+                <img src="images/seller-mobile@2x (1).webp" class="w-full max-w-[600px] h-auto mx-auto mt-6" />
+            </div>
+        </div>
+    </section>
+    <section>
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex flex-col lg:flex-row mt-10 items-start justify-center gap-6 relative">
+                <div>
+                    <img src=" https://assets.depop.com/web/assets/campaign/iphone-mock-no-camera.webp"
+                        class="h-[480px] w-[270px]" />
+
+                </div>
+                <div class="hidden lg:block absolute mr-[620px] border-red-300 ">
+                    <video class="w-[480px] h-[430px] mt-6 z-10 ml-6 aspect-video" autoplay muted loop>
+                        <source src="C:\Users\Rekha\OneDrive\Desktop\project intership1\listing-flow-latest.mp4"
+                            type="video/mp4">
+                    </video>
+
+                </div>
+                <div class="bg-white p-6 md:p-8 max-w-xl w-full">
+
+
+                    <h1 class="text-3xl md:text-4xl font-bold text-gray-800 mb-6">
+                        Depop makes selling simple
+                    </h1>
+
+
+                    <div class="flex gap-4 mb-6">
+                        <div class="text-xl">
+
+                        </div>
+                        <div>
+                            <h2 class="font-bold text-2xl">Pay no selling fee</h2>
+                            <p class="text-gray-500 text-sm">
+                                There's no selling fee, only a payment processing fee, and boosting if you choose.
+                            </p>
+                        </div>
+                    </div>
+
+
+                    <div class="flex gap-4 mb-6">
+                        <div class="text-gray-600 text-xl">
+
+                        </div>
+                        <div>
+                            <h2 class="font-bold text-2xl">Built-in photo editing</h2>
+                            <p class="text-gray-500 text-sm">
+                                Clean up lighting and backgrounds with in-app photo editing to help your shop stand out.
+                            </p>
+                        </div>
+                    </div>
+
+
+                    <div class="flex gap-4 mb-6">
+                        <div class=" text-xl">
+
+                        </div>
+                        <div>
+                            <h2 class="font-bold text-2xl">List in seconds</h2>
+                            <p class="text-gray-500 text-sm">
+                                Create listings fast with AI-powered tools that automatically fill in item details and
+                                descriptions.
+                            </p>
+                        </div>
+                    </div>
+
+
+                    <div class="flex gap-4">
+                        <div class=" text-xl">
+
+                        </div>
+                        <div>
+                            <h2 class="font-bold text-2xl">Sell with confidence</h2>
+                            <p class="text-gray-500 text-sm">
+                                Depop Protection means you can sell with confidence, knowing we've got your back.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <section class="justify-center flex mt-10">
+        <div
+            class="max-w-7xl w-full mx-4 flex flex-col lg:flex-row gap-8 lg:gap-20 bg-pink-100 rounded-3xl overflow-hidden">
+
+            <div>
+                <img src="images/people-snapping-a-selfie (1).webp" class="w-full lg:w-[600px] h-full object-cover" />
+            </div>
+            <div class="w-full lg:w-[600px] p-6">
+                <h1 class="font-bold text-3xl mt-8"> Get Depop in your pocket</h1>
+                <div class="flex gap-4 space-y-5 ">
+                    <i class="fa-solid fa-arrow-pointer text-gray-700 text-xl mt-6"></i>
+                    <p class="text-lg "> Manage your listings on the go</p>
+                </div>
+                <div class="flex gap-4 space-y-5 ">
+                    <i class="fa-regular fa-lightbulb text-yellow-400 text-xl mt-4"></i>
+                    <p class="text-lg"> Track sales and payments in one tap</p>
+                </div>
+                <div class="flex gap-4 space-y-5 ">
+                    <i class="fa-solid fa-mobile-screen-button text-gray-700 text-xl mt-4"></i>
+                    <p class="text-lg"> Respond to buyers instantly</p>
+                </div>
+                <div class="flex gap-4 mt-4">
+                    <div>
+                        <img src="images/unsg7btzn3nuqya39koqvj1554vaeddp.svg" />
+                    </div>
+                    <div>
+                        <img src="images/zyp7ge836nio67z360meqllx8wa3fqr6.svg" />
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+
+    <section class="justify-center flex">
+
+        <div class="mt-10 gap-2 max-w-7xl mx-auto px-4 w-full ">
+            <h1 class=" font-bold text-2xl mb-1"> Popular brand</h1>
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 ">
+                <div>
+                    <div class="grid grid-cols-4 gap-1 w-full">
+
+                        <div>
+                            <img src="images/converse4.webp" class="w-full h-[140px] object-cover" />
+                        </div>
+                        <div>
+                            <img src="images/converse3.webp" class="w-full h-[140px] object-cover" />
+                        </div>
+                        <div>
+                            <img src="images/converse2.webp" class="w-full h-[140px] object-cover" />
+
+                        </div>
+                        <div>
+                            <img src="images/converse1.webp" class="w-full h-[140px] object-cover" />
+                        </div>
+
+
+
+
+                    </div>
+                    <div>
+                        <div class="flex justify-between items-center">
+                            <h1 class="text-xl "> Steven madden</h1>
+                            <button class=" bg-black text-white w-[100px] mt-1"> shop</button>
+                        </div>
+                    </div>
+
+                </div>
+                <div>
+                    <div>
+                        <div class="grid grid-cols-4 gap-1 w-full">
+
+                            <div>
+                                <img src="images/levi-s4.webp"
+                                    class="w-full h-[140px] object-cover hover:bg-gray-200" />
+                            </div>
+                            <div>
+                                <img src="images/levi-s1.webp" class="w-full h-[140px] object-cover" />
+                            </div>
+                            <div>
+                                <img src="images/levi-s2.webp" class="w-full h-[140px] object-cover" />
+
+                            </div>
+                            <div>
+                                <img src="images/levi-s3.webp" class="w-full h-[140px] object-cover" />
+                            </div>
+
+
+
+
+                        </div>
+                        <div>
+                            <div class="flex justify-between items-center">
+                                <h1 class="text-xl "> Lavis</h1>
+                                <button class=" bg-black text-white w-[100px] mt-1"> shop</button>
+                            </div>
+                        </div>
+
+                    </div>
+                   
+                </div>
+                 <div>
+                        <div>
+                            <div class="grid grid-cols-4 gap-1 w-full">
+
+                                <div>
+                                    <img src="images/nike1.webp" class="w-full h-[140px] object-cover" />
+                                </div>
+                                <div>
+                                    <img src="images/nike2.webp" class="w-full h-[140px] object-cover" />
+                                </div>
+                                <div>
+                                    <img src="images/nike3.webp" class="w-full h-[140px] object-cover" />
+
+                                </div>
+                                <div>
+                                    <img src="images/nike4.webp" class="w-full h-[140px] object-cover" />
+                                </div>
+
+
+
+
+                            </div>
+                            <div>
+                                <div class="flex justify-between items-center">
+                                    <h1 class="text-xl "> Nike</h1>
+                                    <button class=" bg-black text-white w-[100px] mt-1"> shop</button>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+            </div>
+        </div>
+    </section>
+
+    </section>
+    <section class="justify-center flex">
+
+        <div class="mt-10 gap-2 max-w-7xl mx-auto px-4 w-full">
+            <h1 class=" font-bold text-2xl md:text-3xl mb-1"> What sellers say about Depop</h1>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-4">
+                <div class="min-h-[200px] p-6 rounded-xl text-center border-2 border-gray-300">
+                    <h1 class="font-bold text-2xl"> @eighthfloorvintage</h1>
+                    <p class="mt-2"> "Depop lets me share my style, give clothes a second life, and most importantly,
+                        helps me be a stay-at-home mom."</p>
+                </div>
+                <div class="min-h-[200px] p-6 rounded-xl text-center border-2 border-gray-300">
+                    <h1 class="font-bold text-2xl"> @jackthriftsiu
+                    </h1>
+                    <p class="mt-2"> "I sell on depop because I love the simplicity of the user face and how easy it is
+                        to list items."</p>
+                </div>
+                <div class="min-h-[200px] p-6 rounded-xl text-center border-2 border-gray-300">
+                    <h1 class="font-bold text-2xl"> @hurricanevtg</h1>
+                    <p class="mt-2"> "We sell on depop because the process is smooth and easy. Everything is very simple
+                        from listing to shipping."</p>
+
+                </div>
+                <div class="min-h-[200px] p-6 rounded-xl text-center border-2 border-gray-300 ">
+                    <h1 class="font-bold mt-0 text-2xl ">@isolatedvtg</h1>
+                    <p class="mt-2"> "Selling on depop is the best side hustle you can do. No seller fees and you can
+                        take it as far as you want to!"</p>
+                </div>
+
+            </div>
+
+
+        </div>
+    </section>
+    <section class="justify-center flex">
+        <div
+            class="bg-pink-100 mt-10 min-h-[190px] w-full max-w-7xl mx-4 rounded-3xl flex flex-col lg:flex-row items-center justify-between p-6">
+            <div>
+                <h1 class="text-3xl lg:text-4xl font-bold"> Keep fashion circular</h1>
+                <div>
+                    <button class="bg-black text-white p-2 mt-4"> Sell Now</button>
+                </div>
+
+            </div>
+            <div class="mt-6 lg:mt-0">
+
+
+                <img src=" https://assets.depop.com/web/assets/dual-homepage/depop-winky.gif" />
+            </div>
+        </div>
+
+    </section>
+
+
+    <footer class=" bg-gray-100 mt-10">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 px-4 md:px-8 lg:px-20 py-10">
+            <div>
+                <h1 class="font-bold text-lg mt-4"> Depop</h1>
+                <ul class=" text-lg space-y-3 mt-4">
+                    <li> About us</li>
+                    <li> Carreers</li>
+                    <li> Blogs</li>
+                    <li> News</li>
+                    <li> Impact</li>
+                </ul>
+            </div>
+            <div>
+                <h1 class="font-bold text-lg mt-4"> Sell</h1>
+                <ul class=" text-lg space-y-3 mt-4">
+                    <li> Sell On Depop</li>
+                    <li>Depop Shipping</li>
+                    <li>Depop Affiliates</li>
+                    <li>Become a Depop Insider</li>
+                    <li> Depop Top Seller Program</li>
+                </ul>
+            </div>
+            <div>
+                <h1 class="font-bold  text-lg mt-4"> Help</h1>
+                <ul class="space-y-3 mt-4">
+                    <li> Help Center</li>
+                    <li> Depop Status</li>
+                </ul>
+            </div>
+            <div>
+                <h1 class="font-bold text-lg mt-4"> Download the Depop App</h1>
+                <div class=" flex gap-2 mt-4">
+                    <div>
+                        <img src="images/get-the-app-qr-code (1).svg">
+                    </div>
+                    <div>
+                        <h1 class=" text-lg"> List faster, track your orders,<br />
+                            and never miss a beat. On iOS and Android.</h1>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="px-4 md:px-8 lg:px-20 pb-6">
+            <div class="flex flex-col lg:flex-row lg:justify-between gap-4">
+                <div class="flex flex-col sm:flex-row gap-2">
+                    <h1 class="font-bold text-lg"> Also of Interest</h1>
+                    <h1 class=" text-lg">Sell Clothes Online with No Selling Fees</h1>
+                </div>
+                <div class="gap-3 flex">
+                    <a href=" https://x.com/askdepop/"> <i class="fa-brands fa-twitter w-[50px]"></i></a>
+
+                    <a href="https://www.instagram.com/depop/"> <i class="fa-brands fa-instagram w-[50px]"></i></a>
+                    <a href=" https://x.com/askdepop/"> <i class="fa-brands fa-tiktok w-[50px]"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class=" bg-gray-300">
+            <div class="flex flex-col md:flex-row gap-4 px-4 md:px-8 lg:px-20 py-6 items-start md:items-center">
+                <div>
+                    <select class=" w-[200px] bg-gray-100 h-[50px] hover:border-2 border-yellow-300 text-center">
+                        <option> United State</option>
+                        <option> Austrilia</option>
+                        <option> Itely</option>
+                        <option> France</option>
+                        <option> Zeeland</option>
+                        <option> United Kingdom</option>
+                    </select>
+                </div>
+                <div class="flex flex-wrap gap-4 md:ml-auto">
+                    <h1> Sitemaps</h1>
+                    <h1> Terms And Condition</h1>
+                    <h1> Privacy</h1>
+                    <h1> Cookies</h1>
+                </div>
+            </div>
+
+        </div>
+
+    </footer>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const toggleBtn = document.querySelector("[data-mobile-menu-toggle]");
+            const mobileMenu = document.querySelector("[data-mobile-menu]");
+            toggleBtn?.addEventListener("click", () => mobileMenu?.classList.toggle("hidden"));
+        });
+    </script>
+</body>
+
+</html>
